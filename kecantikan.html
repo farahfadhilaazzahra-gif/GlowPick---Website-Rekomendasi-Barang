@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Produk Kecantikan</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="header">
+        <h1>Rekomendasi Produk Kecantikan</h1>
+        <p>Semoga Cocok ya 😆</p>
+    </div>
+
+    <div class="content">
+
+        <div class="product-card">
+            <img src="images/skincare1.jpg" class="product-img" alt="SKIN1004 Madagascar Centella Asiatica Ampoule">
+
+            <h2>Skin1004 Madagascar Centella Asiatica Ampoule</h2>
+            <p class="price">Rp 187.000,00</p>
+
+            <p class="desc">
+                Ampoule Skin 1004 ini teksturnya ringan banget dan langsung menyerap tanpa bikin lengket. 
+                Setelah dipakai, kulit terasa lebih tenang dan calming, cocok banget untuk kulit kamu yang lagi kemerahan atau iritasi, apalagi setelah eksfoliasi. Produk ini juga cocok banget buat yang punya kulit berminyak, karena cepat menyerap tanpa meninggalkan rasa berat. Biasanya aku pakai ini malam hari dan bangun dengan kulit yang lebih lembap dan terasa lebih sehat.
+                Selain itu, Ampoule Skin 1004 juga efektif meredakan kemerahan, memperkuat skin barrier, dan memberikan hidrasi mendalam.
+            </p>
+
+            <table class="spec-table">
+                <tr>
+                    <th>Kategori</th>
+                    <td>Serum Wajah</td>
+                </tr>
+                <tr>
+                    <th>Jenis Kulit</th>
+                    <td>Normal – Berminyak – Sensitif – Semua Jenis Kulit</td>
+                </tr>
+                <tr>
+                    <th>Isi</th>
+                    <td>100 ml</td>
+                </tr>
+                <tr>
+                    <th>Negara Asal</th>
+                    <td>Korea</td>
+                </tr>
+            </table>
+
+            <p>Rating dari aku:
+                <span class="stars">★★★★★</span>
+            </p>
+
+            <a href="https://s.shopee.co.id/5q1AFAC4dU"
+               onclick="return konfirmBeli('Ampoule')"
+               class="buy-btn">
+               Lihat Produk
+            </a>
+        </div>
+
+        <div class="product-card">
+            <img src="images/kosmetik2.jpg" class="product-img" alt="SKINTIFIC - Perfect Stay Velvet Matte Cushion">
+
+            <h2>SKINTIFIC - Perfect Stay Velvet Matte Cushion</h2>
+            <p class="price">Rp 143.000,00</p>
+
+            <p class="desc">
+                Produk ini cocok banget buat kulit kombinasi, sensitif, dan berminyak karena gak bikin ngecrack atau kering. 
+                Tahan seharian, bahkan dari jam 8 pagi sampai 7 malam masih aman. Cushion 03A Almond juga jadi favorit aku karena finish matte yang halus dan natural, gak bikin kaku atau cakey.
+                Coverage-nya medium dan buildable, jadi bisa dipakai daily atau acara penting. Formulanya tetap stabil setelah setahun, gak menggelap, dan tetap gampang diblend. Kalau cari cushion matte yang ringan, awet, dan natural, Skintific Perfect Stay Velvet Matte Cushion ini pilihan yang perfect banget.
+            </p>
+
+            <table class="spec-table">
+                <tr>
+                    <th>Kategori</th>
+                    <td>Kosmetik</td>
+                </tr>
+                <tr>
+                    <th>Jenis Kulit</th>
+                    <td>Berminyak – Kombinasi</td>
+                </tr>
+                <tr>
+                    <th>Isi</th>
+                    <td>11 ml</td>
+                </tr>
+                <tr>
+                    <th>Negara Asal</th>
+                    <td>Indonesia</td>
+                </tr>
+            </table>
+
+            <p>Rating dari aku:
+                <span class="stars">★★★★★</span>
+            </p>
+
+            <a href="https://s.shopee.co.id/4LCMTiFvnN"
+               onclick="return konfirmBeli('Cushion Skintific')"
+               class="buy-btn">
+               Lihat Produk
+            </a>
+        </div>
+
+        <div class="request-box">
+            <h2>Minta Rekomendasi Produk Lain</h2>
+            <p>Kalau kamu punya kebutuhan khusus, isi form ini ya. 😉</p>
+
+            <form onsubmit="return kirimRequest()">
+                <label>Nama kamu:</label><br>
+                <input type="text" id="namaPeminta" placeholder="Tulis nama kamu"><br><br>
+
+                <label>Email (opsional):</label><br>
+                <input type="text" id="emailPeminta" placeholder="contoh: kamu@mail.com"><br><br>
+
+                <label>Kategori produk yang kamu cari:</label><br>
+                <select id="kategoriProduk">
+                    <option value="Kecantikan">Kecantikan</option>
+                    <option value="Elektronik">Elektronik</option>
+                    <option value="Fashion">Fashion</option>
+                    <option value="Lainnya">Lainnya</option>
+                </select><br><br>
+
+                <label>Ceritakan sedikit kebutuhanmu:</label><br>
+                <textarea id="keterangan" rows="4" cols="40"
+                    placeholder="Contoh: kulitku kering dan gampang iritasi, butuh serum yang melembabkan tapi ga bikin perih."></textarea><br><br>
+
+                <button type="submit" class="form-btn">Kirim Request</button>
+                <button type="reset" class="form-btn form-btn-reset">Reset</button>
+            </form>
+        </div>
+
+        <a href="index.html" class="back-btn">← Kembali ke Homepage</a>
+    </div>
+
+    <div class="footer">
+        <p>© 2025 Website Rekomendasi Produk</p>
+    </div>
+
+    <script>
+        function konfirmBeli(namaProduk) {
+            var yakin = confirm("Kamu akan membuka link pembelian untuk: " + namaProduk + "\nLanjut?");
+            if (yakin) {
+                alert("Oke, link akan dibuka. Jangan lupa cek deskripsi produk dengan teliti ya 😉");
+                return true; // lanjut buka link
+            } else {
+                alert("Oke, batal dulu. Bisa bandingkan produk lain dulu 😊");
+                return false; // batal buka link
+            }
+        }
+
+        function kirimRequest() {
+            var nama = document.getElementById("namaPeminta").value.trim();
+            var kategori = document.getElementById("kategoriProduk").value;
+            var ket = document.getElementById("keterangan").value.trim();
+
+            if (nama === "") {
+                alert("Nama wajib diisi dulu ya 😊");
+                return false;
+            }
+
+            if (ket === "") {
+                alert("Tulis sedikit kebutuhanmu biar rekomendasinya lebih tepat 🙏");
+                return false;
+            }
+
+            var yakin = confirm("Kamu yakin mau kirim request rekomendasi untuk kategori: " + kategori + "?");
+            if (yakin) {
+                alert("Terima kasih, " + nama + "! Request kamu sudah tercatat.\nNanti rekomendasinya disesuaikan dengan kebutuhanmu 🤍");
+                return false; 
+            } else {
+                alert("Request dibatalkan. Kamu masih bisa edit dulu kok 🙂");
+                return false;
+            }
+        }
+    </script>
+
+</body>
+</html>

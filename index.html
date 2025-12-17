@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Website Rekomendasi Produk</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+    <!-- PANGGIL CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- HEADER -->
+    <div class="header">
+        <h1>Welcome To GlowPick</h1>
+        <p>Find your glow, Pick your faves</p>
+    </div>
+
+    <!-- KONTEN -->
+    <div class="content">
+        <h2>Pilih Kategori Produk</h2>
+        <ul>
+            <li><a href="kecantikan.html" onclick="klikKategori('Kecantikan')">Produk Kecantikan</a></li>
+            <li><a href="elektronik.html" onclick="klikKategori('Elektronik')">Produk Elektronik</a></li>
+            <li><a href="fashion.html" onclick="klikKategori('Fashion')">Produk Fashion</a></li>
+        </ul>
+    </div>
+
+    <script>
+        function klikKategori(namaKategori) {
+            alert("Kamu memilih kategori: " + namaKategori);
+        }
+        
+    </script>
+    <div class="footer">
+        <p>© 2025 Website Rekomendasi Produk</p>
+    </div>
+
+
+</body>
+</html>

@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Produk Fashion</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="header">
+        <h1>Rekomendasi Produk Fashion</h1>
+        <p>Semoga Cocok ya 😆</p>
+    </div>
+
+    <div class="content">
+        <div class="product-card">
+            <img src="images/fashion1.jpg" class="product-img" alt="Gadabang Hoodie Boxy Double Zipper">
+
+            <h2>Gadabang Hoodie Boxy Double Zipper</h2>
+            <p class="price">Rp 147.000,00</p>
+
+            <p class="desc">
+                Gadabang Hoodie Boxy ini enak banget dipakai! 
+                Bahannya fleece yang nyaman dan cukup hangat, cocok buat cuaca yang nggak terlalu panas. 
+                Desainnya yang boxy dan ada double zipper bikin hoodie ini terlihat lebih modern dan stylish, jadi bukan cuma buat santai di rumah, tapi juga buat tampil keren di luar. 
+                Yang paling aku suka, ada reflective list yang bisa menyala kalau kena cahaya, jadi bukan cuma keren, tapi juga lebih aman kalau dipakai malam hari. 
+                Simple tapi tetap keren, cocok buat kamu yang suka gaya santai tapi tetap ingin terlihat stylish!
+            </p>
+
+            <table class="spec-table">
+                <tr><th>Bahan</th><td>Fleece</td></tr>
+                <tr><th>Ukuran</th><td>XS – S – M – L – XL – XXL</td></tr>
+                <tr><th>Warna</th><td>Hitam</td></tr>
+                <tr><th>Model</th><td>Boxy</td></tr>
+            </table>
+
+            <p>Rating dari aku: <span class="stars">★★★★★</span></p>
+
+            <a href="https://s.shopee.co.id/3qG6OHywcz"
+               onclick="return konfirmBeli('Gadabang Hoodie Boxy Double Zipper')"
+               class="buy-btn">
+               Lihat Produk
+            </a>
+        </div>
+
+        <div class="product-card">
+            <img src="images/fashion2.jpg" class="product-img" alt="Sneakers Kanky Yuga Makie">
+
+            <h2>Sneakers Kanky Yuga Makie</h2>
+            <p class="price">Rp 228.800,00</p>
+
+            <p class="desc">
+                Jujur, aku pakai Sepatu Yuga Makie ini dan langsung merasa nyaman banget! 
+                Sepatunya ringan banget, jadi setiap langkah tuh nggak terasa berat. 
+                Outsole-nya yang anti-slip bikin aku merasa stabil dan aman banget, apalagi pas jalan jauh. 
+                Yang aku suka, bagian atasnya pakai knitting jadi kaki tetap sejuk dan nggak lembab meskipun dipakai seharian. 
+                Desainnya juga simpel dan stylish, jadi gampang banget dipadupadankan dengan berbagai gaya, dari kasual hingga semi-formal. 
+                Insole memory foam-nya juga empuk, bikin kaki nggak capek meski dipakai lama. 
+                Sepatu ini beneran worth it banget buat dipakai sehari-hari.
+            </p>
+
+            <table class="spec-table">
+                <tr><th>Bahan</th><td>Upper Knitting</td></tr>
+                <tr><th>Ukuran</th><td>36 – 46</td></tr>
+                <tr><th>Berat</th><td>± 650 gram/pasang</td></tr>
+                <tr><th>Warna</th><td>All black , Black/Grey, White/Light Grey, Light Grey/Pink, Beige/Pink, White/Light Pink</td></tr>
+            </table>
+            <p>Rating dari aku: <span class="stars">★★★★☆</span></p>
+
+            <a href="https://s.shopee.co.id/1LYlPm6ARO"
+               onclick="return konfirmBeli('Sneakers Kanky Yuga Makie')"
+               class="buy-btn">
+               Lihat Produk
+            </a>
+        </div>
+
+        <div class="request-box">
+            <h2>Minta Saran Outfit</h2>
+            <p>Ceritain dulu gaya kamu kayak gimana biar bisa direkomenin 😉</p>
+
+            <form onsubmit="return kirimRequest()">
+                <label>Nama:</label><br>
+                <input type="text" id="namaPeminta"><br><br>
+
+                <label>Lebih sering dipakai kemana?</label><br>
+                <select id="kategoriKegiatan">
+                    <option value="Kuliah">Kuliah</option>
+                    <option value="Kerja">Kerja</option>
+                    <option value="Nongkrong">Nongkrong</option>
+                    <option value="Acara Formal">Acara Formal</option>
+                    <option value="Lainnya">Lainnya</option>
+                </select><br><br>
+
+                <label>Deskripsikan style yang kamu suka:</label><br>
+                <textarea id="keterangan" rows="4"
+                    placeholder="Contoh: suka yang simple, nggak terlalu ramai, warna netral, dan nyaman."></textarea><br><br>
+
+                <button type="submit" class="form-btn">Kirim</button>
+                <button type="reset" class="form-btn form-btn-reset">Reset</button>
+            </form>
+        </div>
+
+        <a href="index.html" class="back-btn">← Kembali ke Homepage</a>
+    </div>
+
+    <div class="footer">
+        <p>© 2025 Website Rekomendasi Produk</p>
+    </div>
+
+    <script>
+        function konfirmBeli(namaProduk) {
+            var yakin = confirm("Mau lihat detail & link pembelian untuk: " + namaProduk + "?");
+            if (yakin) {
+                alert("Sip, jangan lupa cek size chart & review pembeli lain dulu ya 🫶");
+                return true;
+            } else {
+                alert("Oke, kamu bisa bandingin produk lain dulu 😊");
+                return false;
+            }
+        }
+
+        function kirimRequest() {
+            var nama = document.getElementById("namaPeminta").value.trim();
+            var kegiatan = document.getElementById("kategoriKegiatan").value;
+            var ket = document.getElementById("keterangan").value.trim();
+
+            if (nama === "" || ket === "") {
+                alert("Nama dan deskripsi style wajib diisi ya 😄");
+                return false;
+            }
+
+            var lanjut = confirm("Kamu yakin mau kirim request outfit untuk: " + kegiatan + "?");
+            if (lanjut) {
+                alert("Makasih, " + nama + "! Request outfit kamu sudah tercatat. Nanti bisa dikembangin jadi sistem rekomendasi outfit 👕👟");
+            } else {
+                alert("Request dibatalkan, boleh revisi dulu kalau mau 🙂");
+            }
+            return false;
+        }
+    </script>
+
+</body>
+</html>

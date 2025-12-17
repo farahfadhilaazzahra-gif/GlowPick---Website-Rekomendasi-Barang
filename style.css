@@ -1,0 +1,161 @@
+:root{
+    --dark: #64242f;
+    --medium: #B44446;
+    --soft: #FC8F8F;
+    --light: #DFD9D8;
+}
+html, body {
+    height: 100%;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+}
+
+.content {
+    flex: 1;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: var(--light);
+    margin: 0;
+    padding: 0;
+    color: var(--dark);
+}
+
+.header {
+    background-color: var(--dark);
+    font-family: 'Poppins', sans-serif;
+    font-size: 20px;
+    font-weight: 70;
+    letter-spacing: 1px;
+    text-shadow: 1px 1px 4px rgba(0,0,0,0.4);
+    color: white;
+    padding: 30px;
+    text-align: center;
+}
+
+.content {
+    text-align: center;
+    padding: 20px;
+}
+
+.content ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+.content ul li {
+    margin: 12px 0;
+}
+
+.content ul li a {
+    color: var(--dark);
+    font-size: 20px;
+    padding: 10px 20px;
+    background-color: var(--soft);
+    border-radius: 8px;
+    display: inline-block;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.content ul li a:hover {
+    background-color: var(--medium);
+    color: white;
+}
+
+ .product-img {
+    width: 100%;  
+    max-width: 300px;  
+    height: auto;  
+    display: block;
+    margin: 0 auto;  
+}
+
+.footer {
+    background-color: var(--dark);
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 30px;
+}
+
+.spec-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 10px 0 15px 0;
+    font-size: 14px;
+}
+
+.spec-table th,
+.spec-table td {
+    border: 1px solid #ccc;
+    padding: 6px 8px;
+    text-align: left;
+}
+
+.spec-table th {
+    background-color: var(--light);
+    width: 35%;
+}
+
+.request-box {
+    background-color: white;
+    padding: 20px;
+    margin: 30px auto;
+    max-width: 500px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    text-align: left;
+}
+
+.request-box h2 {
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.request-box input[type="text"],
+.request-box select,
+.request-box textarea {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 8px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-family: inherit;
+}
+
+.form-btn {
+    background-color: var(--medium);
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-right: 5px;
+    margin-top: 5px;
+}
+
+.form-btn:hover {
+    background-color: var(--dark);
+}
+
+.form-btn-reset {
+    background-color: #999;
+}
+
+.form-btn-reset:hover {
+    background-color: #666;
+}
+
+.extra-btn {
+    margin-top: 10px;
+    background-color: var(--soft);
+    color: var(--dark);
+}
+
+.extra-btn:hover {
+    background-color: var(--medium);
+    color: white;
+}

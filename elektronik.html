@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Produk Elektronik</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="header">
+        <h1>Rekomendasi Produk Elektronik</h1>
+        <p>Semoga Cocok ya 😆 </p>
+    </div>
+
+    <div class="content">
+
+        <div class="product-card">
+            <img src="images/elektronik1.jpg" class="product-img" alt="Soundcore Anker Select 4 Go">
+
+            <h2>Soundcore Anker Select 4 Go</h2>
+            <p class="price">Rp 260.480,00</p>
+
+            <p class="desc">
+                Menurut aku Soundcore Select 4 Go ini worth banget buat yang cari speaker Bluetooth portable yang bisa dibawa kemana‑mana.
+                 Suaranya lumayan jernih dan cukup kuat untuk ukuran kecilnya, plus daya baterainya tuh tahan lama banget sampai sekitar 20 jam—jadi enak dipakai dari pagi sampe malem tanpa sering nge‑charge. 
+                 Speaker ini juga punya sertifikasi IP67, jadi tahan air dan debu, cocok buat dipakai outdoor atau di kamar mandi tanpa khawatir rusak. 
+                 Desainnya ringan dan ada tali buat digantung, jadi gampang dibawa jalan‑jalan. Buat ukuran harganya yang terjangkau, performa dan fiturnya tuh bikin puas banget buat daily use ataupun piknik sama teman.
+            </p>
+
+            <table class="spec-table">
+                <tr><th>Jenis</th><td>Speaker</td></tr>
+                <tr><th>Berat</th><td>265 gram</td></tr>
+                <tr><th>Water Resistance Level</th><td>IP67</td></tr>
+                <tr><th>Kapasitas Baterai</th><td>2400mAh</td></tr>
+            </table>
+
+            <p>Rating dari aku: <span class="stars">★★★★☆</span></p>
+
+            <a href="https://s.shopee.co.id/30gyuKGcWT"
+               onclick="return konfirmBeli('Soundcore Anker Select 4 Go')"
+               class="buy-btn">
+               Lihat Produk
+            </a>
+        </div>
+
+        <div class="product-card">
+            <img src="images/elektronik2.jpg" class="product-img" alt="ROBOT Smart Powerbank Mini RT17">
+
+            <h2>ROBOT Smart Powerbank Mini RT17</h2>
+            <p class="price">Rp 177.999,00</p>
+
+            <p class="desc">
+                ROBOT Powerbank Mini 10000mAh ini benar-benar jadi solusi praktis buat kamu yang butuh powerbank dengan kapasitas besar, tapi tetap kompak dan ringan. 
+                Dengan kapasitas 10000mAh, kamu bisa nge-charge perangkat lebih lama. 
+                Powerbank ini cuma berat 130 gram, jadi nyaman dibawa-bawa, apalagi sudah dilengkapi dengan strap tambahan yang bikin gampang dibawa saat beraktivitas. 
+                Fast charging 18W-nya juga memungkinkan kamu mengisi 2 perangkat sekaligus dengan cepat dan aman. 
+                Selain itu, kabel Type-C sudah terintegrasi, jadi nggak perlu khawatir bawa kabel tambahan. 
+                Cocok banget buat kamu yang butuh powerbank praktis, cepat, dan tahan lama.
+            </p>
+
+            <table class="spec-table">
+                <tr><th>Kapasitas</th><td>10.000mAh</td></tr>
+                <tr><th>Output</th><td>5V/2A</td></tr>
+                <tr><th>Power</th><td>37Wh</td></tr>
+                <tr><th>Port</th><td>2 USB + 1 Type-C</td></tr>
+                <tr><th>Berat</th><td>222 gram</td></tr>
+            </table>
+
+            <p>Rating dari aku: <span class="stars">★★★★★</span></p>
+
+            <a href="https://s.shopee.co.id/gJ49qbO8x"
+               onclick="return konfirmBeli('ROBOT Smart Powerbank Mini RT17')"
+               class="buy-btn">
+               Lihat Produk
+            </a>
+        </div>
+
+        <div class="request-box">
+            <h2>Minta Rekomendasi Elektronik Lain</h2>
+
+            <form onsubmit="return kirimRequest()">
+                <label>Nama:</label><br>
+                <input type="text" id="namaPeminta"><br><br>
+
+                <label>Kategori Elektronik:</label><br>
+                <select id="kategoriProduk">
+                    <option value="Spekaer">Speaker</option>
+                    <option value="Powerbank">Powerbank</option>
+                    <option value="Laptop">Laptop</option>
+                    <option value="Monitor">Monitor</option>
+                    <option value="Lainnya">Lainnya</option>
+                </select><br><br>
+
+                <label>Kebutuhanmu:</label><br>
+                <textarea id="keterangan" rows="4"></textarea><br><br>
+
+                <button type="submit" class="form-btn">Kirim</button>
+                <button type="reset" class="form-btn form-btn-reset">Reset</button>
+            </form>
+        </div>
+
+        <a href="index.html" class="back-btn">← Kembali ke Homepage</a>
+    </div>
+
+    <div class="footer">
+        <p>© 2025 Website Rekomendasi Produk</p>
+    </div>
+
+    <script>
+        function konfirmBeli(namaProduk) {
+            var yakin = confirm("Kamu yakin mau buka link pembelian untuk: " + namaProduk + "?");
+            if (yakin) {
+                alert("Oke, link akan dibuka!");
+                return true;
+            } else {
+                alert("Batal dulu gapapa ya 😊");
+                return false;
+            }
+        }
+
+        function kirimRequest() {
+            var nama = document.getElementById("namaPeminta").value.trim();
+            var kategori = document.getElementById("kategoriProduk").value;
+            var ket = document.getElementById("keterangan").value.trim();
+
+            if (nama === "" || ket === "") {
+                alert("Nama dan kebutuhan wajib diisi ya 🙏");
+                return false;
+            }
+
+            var lanjut = confirm("Kirim request untuk kategori: " + kategori + "?");
+            if (lanjut) {
+                alert("Terima kasih, " + nama + "! Request kamu sudah diterima.");
+            } else {
+                alert("Request dibatalkan.");
+            }
+            return false;
+        }
+
+    </script>
+
+</body>
+</html>
